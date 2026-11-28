@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WorldwideGigs: Remote jobs open worldwide</title>
+  <meta name="description" content="WorldwideGigs lists remote jobs from hiring platforms around the world. Filter by your country, pay and skills, then apply on the hiring platform.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="site-name">WorldwideGigs</p>
+      <p class="tagline">Remote jobs open worldwide. Filter by your country, pay and skills, then apply on the hiring platform.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="filters" aria-label="Filter jobs">
+      <div class="field field-search">
+        <label for="search">Search</label>
+        <input type="search" id="search" placeholder="Search by role, platform or keyword" autocomplete="off">
+      </div>
+
+      <div class="field">
+        <label for="eligibility">Country and eligibility</label>
+        <select id="eligibility">
+          <option value="all">All countries</option>
+          <option value="nigeria">Nigeria eligible</option>
+          <option value="worldwide">Worldwide</option>
+          <option value="us_only">US only</option>
+          <option value="us_ca_uk">US, Canada and UK</option>
+          <option value="other_restricted">Other location restricted</option>
+          <option value="not_confirmed">Eligibility not confirmed</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="all">All categories</option>
+          <option value="AI training">AI training</option>
+          <option value="software engineering">Software engineering</option>
+          <option value="data">Data</option>
+          <option value="platform">Platform to join</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="pay-type">Pay type</label>
+        <select id="pay-type">
+          <option value="all">All pay types</option>
+          <option value="hourly">Hourly</option>
+          <option value="per task">Per task</option>
+          <option value="salary-monthly">Salary, monthly</option>
+          <option value="yearly">Yearly</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="pay-band">Pay</label>
+        <select id="pay-band">
+          <option value="all">All pay levels</option>
+          <option value="under_10">Under $10 an hour</option>
+          <option value="band_10_25">$10 to $25 an hour</option>
+          <option value="band_25_50">$25 to $50 an hour</option>
+          <option value="band_50_plus">$50 an hour or more</option>
+          <option value="salary">Salary or monthly pay</option>
+          <option value="other">Other pay format</option>
+          <option value="unstated">Pay not stated</option>
+        </select>
+      </div>
+
+      <div class="field field-check">
+        <label class="check-label" for="pay-stated">
+          <input type="checkbox" id="pay-stated">
+          Pay stated only
+        </label>
+      </div>
+    </section>
+
+    <p class="results" id="results" aria-live="polite"></p>
+
+    <section class="jobs" id="jobs" aria-label="Job listings"></section>
+
+    <noscript>
+      <p class="notice">This site needs JavaScript turned on to show job listings.</p>
+    </noscript>
+
+    <section class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About WorldwideGigs</h2>
+      <p>WorldwideGigs lists remote jobs from hiring platforms around the world. Every listing shows its pay and who can apply, exactly as the hiring platform states it. Where a listing is restricted to one country or region, that is shown on the card. Where eligibility is not confirmed, that is shown too, so you can check before you apply.</p>
+      <p>Applying always happens on the hiring platform itself. Some apply links are referral links, which may earn WorldwideGigs a reward at no extra cost to you. Listings are checked and updated regularly.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>WorldwideGigs</p>
+      <p id="updated">Listings are checked and updated regularly.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
