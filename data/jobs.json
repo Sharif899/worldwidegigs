@@ -481,6 +481,36 @@
    "pay_band": "band_50_plus",
    "note": "Referral reward $1,000 if your referral is selected and completes at least 10 hours of work. Apply link is Sherif's micro1 referral link.",
    "logo": "assets/logos/micro1.svg"
+  },
+  {
+   "platform": "micro1",
+   "pay": "$60 to $120/hr",
+   "pay_type": "hourly",
+   "category": "AI training",
+   "closing_date": null,
+   "eligibility": "Global, remote",
+   "eligibility_group": "worldwide",
+   "pay_band": "band_50_plus",
+   "logo": "assets/logos/micro1.svg",
+   "title": "Senior ML Engineer",
+   "apply_url": "https://expertwoka.com/opportunities/senior-ml-engineer-micro1",
+   "description": "ML experts for model development, training and inference systems, numerical computing, performance optimization, and Python. Output-based, paid per task that meets the project specifications.",
+   "note": "Listed in the ExpertWoka mail of 27 Nov 2026; apply link goes to ExpertWoka, which routes to micro1. Roles typically filled within 48 hours."
+  },
+  {
+   "platform": "micro1",
+   "pay": "$60 to $120/hr",
+   "pay_type": "hourly",
+   "category": "AI training",
+   "closing_date": null,
+   "eligibility": "Global, remote",
+   "eligibility_group": "worldwide",
+   "pay_band": "band_50_plus",
+   "logo": "assets/logos/micro1.svg",
+   "title": "STEM Expert",
+   "apply_url": "https://expertwoka.com/opportunities/stem-expert-micro1",
+   "description": "STEM and scientific-domain experts for technical problem solving, scientific reasoning, data analysis, and Python-based workflows. About 15 hours per week.",
+   "note": "Listed in the ExpertWoka mail of 27 Nov 2026; apply link goes to ExpertWoka, which routes to micro1. Roles typically filled within 48 hours."
   }
  ]
 }
