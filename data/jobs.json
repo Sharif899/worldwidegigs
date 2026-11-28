@@ -78,51 +78,6 @@
    "logo": "assets/logos/rustlabs.png"
   },
   {
-   "title": "ML/AI Systems Engineer",
-   "platform": "Crossing Hurdles",
-   "pay": "$22 to $25/hr",
-   "pay_type": "hourly",
-   "category": "AI training",
-   "apply_url": "https://www.jobberman.com/listings/machine-learning-engineer-25hr-remote-n92dzg",
-   "description": "Design and build multi step agentic workflows for reasoning and validation, and evaluate agent performance.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "band_10_25",
-   "note": "Needs 4+ hours per day PST overlap.",
-   "logo": "assets/logos/crossing-hurdles.png"
-  },
-  {
-   "title": "Software Engineer, Open Source Contributions",
-   "platform": "Crossing Hurdles",
-   "pay": "$50 to $100/hr",
-   "pay_type": "hourly",
-   "category": "software engineering",
-   "apply_url": "https://www.jobberman.com/listings/software-engineer-remote-9kw85w",
-   "description": "Develop and refine features in existing open source codebases.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "band_50_plus",
-   "note": "Index only; employer listed as confidential.",
-   "logo": "assets/logos/crossing-hurdles.png"
-  },
-  {
-   "title": "Sr Full Stack Software Engineer",
-   "platform": "Crossing Hurdles",
-   "pay": "$50 to $100/hr",
-   "pay_type": "hourly",
-   "category": "software engineering",
-   "apply_url": "https://www.jobberman.com/listings/software-developer-remote-45pek8",
-   "description": "Develop, modify and debug front and back end code and review AI generated solutions.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "band_50_plus",
-   "note": "Index only; employer listed as confidential.",
-   "logo": "assets/logos/crossing-hurdles.png"
-  },
-  {
    "title": "Senior Data Scientist",
    "platform": "Proxify AB",
    "pay": null,
@@ -181,51 +136,6 @@
    "pay_band": "salary",
    "note": "Pay figures are 2025 to 2026 market data, not Andela stated; rigorous vetting and matching takes 1 to 4 weeks.",
    "logo": "assets/logos/andela.png"
-  },
-  {
-   "title": "Senior Software Engineering Consultant (JRA Consult)",
-   "platform": "JRA Consult (via Jobberman)",
-   "pay": "USD 2,500 to 4,000/month",
-   "pay_type": "salary",
-   "category": "software engineering",
-   "apply_url": "https://www.jobberman.com/jobs/engineering-technology/remote?work_type=unspecified",
-   "description": "Represent engineering capability in client interviews, lead technical discussions and review proposed solutions.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "band_10_25",
-   "note": "No direct listing URL in the report; employer identified via a Facebook post, verify on the application page.",
-   "logo": "assets/logos/jra-consult.svg"
-  },
-  {
-   "title": "Senior Full Stack Engineer (AI training examples)",
-   "platform": "Undisclosed (via Jobberman)",
-   "pay": "NGN 3,000,000 to 4,000,000/month",
-   "pay_type": "salary",
-   "category": "software engineering",
-   "apply_url": "https://www.jobberman.com/jobs/contract?experience=senior-level",
-   "description": "Build diverse production quality applications to serve as training examples for AI models.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "band_10_25",
-   "note": "Employer unnamed; title and pay pairing from board snippets, confirm on the listing.",
-   "logo": "assets/logos/undisclosed.svg"
-  },
-  {
-   "title": "LLM Evaluator / Data Annotator (platform to join)",
-   "platform": "Fuzu Atlas",
-   "pay": null,
-   "pay_type": null,
-   "category": "platform",
-   "apply_url": "https://www.fuzu.com/atlas/talent-ecosystem",
-   "description": "AI response evaluation, data annotation, safety review and labelling, with Employer of Record in Nigeria.",
-   "closing_date": null,
-   "eligibility": "Africa deep, Employer of Record in Nigeria",
-   "eligibility_group": "nigeria",
-   "pay_band": "unstated",
-   "note": "Pay not stated.",
-   "logo": "assets/logos/fuzu.png"
   },
   {
    "title": "Neevo (platform to join)",
@@ -376,21 +286,6 @@
    "pay_band": "unstated",
    "note": "Pay not stated in the listing; aggregator estimate $10 to $22/hr is unconfirmed; caption work is below senior level.",
    "logo": "assets/logos/turing.png"
-  },
-  {
-   "title": "QuickBooks AI Trainer, Non US",
-   "platform": "Crossing Hurdles",
-   "pay": "$9 to $12/hr",
-   "pay_type": "hourly",
-   "category": "AI training",
-   "apply_url": "https://www.jobberman.com/listings/accounting-experts-12hr-remote-n92x79",
-   "description": "Evaluate AI responses to small business and accounting questions across correctness, completeness, relevance and reasoning.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "band_10_25",
-   "note": "Domain stretch: requires strong accounting, FP&A or auditing experience and active QuickBooks Online use.",
-   "logo": "assets/logos/crossing-hurdles.png"
   },
   {
    "title": "Ubuntu/Linux User for AI Data Training",
@@ -584,7 +479,7 @@
    "eligibility": "Nigeria eligible",
    "eligibility_group": "nigeria",
    "pay_band": "band_25_50",
-   "note": "No direct apply link captured in the report; role listed on this board, apply via Crossing Hurdles on Jobberman or LinkedIn.",
+   "note": "No direct apply link captured in the report; role listed on this board, apply via Crossing Hurdles on LinkedIn.",
    "logo": "assets/logos/crossing-hurdles.png"
   },
   {
@@ -675,21 +570,6 @@
    "eligibility_group": "nigeria",
    "pay_band": "band_50_plus",
    "note": "No direct apply link captured in the report; listing seeks an engineering PhD, Sherif's PhD is Data Science.",
-   "logo": "assets/logos/crossing-hurdles.png"
-  },
-  {
-   "title": "Content Reviewer / Video Data Annotation Specialist",
-   "platform": "Crossing Hurdles",
-   "pay": "$8 to $10/hr",
-   "pay_type": "hourly",
-   "category": "AI training",
-   "apply_url": "https://www.jobberman.com/listings/content-reviewer-10hr-remote-z8xgkk",
-   "description": "Review and annotate short video and audio clips and assess the accuracy of AI generated descriptions.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "under_10",
-   "note": "Low pay and below senior level, filler work only.",
    "logo": "assets/logos/crossing-hurdles.png"
   },
   {
@@ -918,21 +798,6 @@
    "logo": "assets/logos/transperfect.png"
   },
   {
-   "title": "STEM Expert",
-   "platform": "Weekday",
-   "pay": "$60 to $120/hr",
-   "pay_type": "hourly",
-   "category": "AI training",
-   "apply_url": "https://apply.workable.com/weekday-1/j/F11DCEC70E",
-   "description": "STEM expert work for AI training, output based pay.",
-   "closing_date": null,
-   "eligibility": "US and India only on the live page, despite Global text",
-   "eligibility_group": "other_restricted",
-   "pay_band": "band_50_plus",
-   "note": "Live Workable page header lists only United States / India; verified live 26 Nov 2026. Output based pay, minimum submissions to qualify.",
-   "logo": "assets/logos/weekday.png"
-  },
-  {
    "title": "Yoruba AI Product Evaluator",
    "platform": "Productive Playhouse",
    "pay": "$9/hr",
@@ -946,21 +811,6 @@
    "pay_band": "under_10",
    "note": "Project managed via Upwork; talent pool, no guaranteed hours.",
    "logo": "assets/logos/productive-playhouse.png"
-  },
-  {
-   "title": "Domain Specialist, AI Training & RLHF (Remote)",
-   "platform": "Nouvells",
-   "pay": null,
-   "pay_type": null,
-   "category": "AI training",
-   "apply_url": "https://api.jobberman.com/listings/domain-specialist-ai-training-rlhf-remote-x8q0vv",
-   "description": "Create high signal training data, evaluate model reasoning and design complex benchmarks for frontier AI labs.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "unstated",
-   "note": "Pay not stated (competitive project based pay); published 14 Nov 2026; technical evaluation is paid.",
-   "logo": "assets/logos/nouvells.png"
   },
   {
    "title": "Generative AI Associate, Masters/PhD",
@@ -1171,36 +1021,6 @@
    "pay_band": "unstated",
    "note": "Posted 18 Nov 2026; location eligibility fails for Nigeria despite Team Anywhere branding. Pay not stated.",
    "logo": "assets/logos/atlassian.png"
-  },
-  {
-   "title": "Image Data Contributor and Evaluator",
-   "platform": "SabiRecruit",
-   "pay": "NGN 470,000/month",
-   "pay_type": "salary",
-   "category": "AI training",
-   "apply_url": "https://www.jobberman.com/listings/image-data-contributor-and-evaluator-qzg9rk",
-   "description": "Review text, images, audio and other samples, label datasets and evaluate AI responses.",
-   "closing_date": null,
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "under_10",
-   "note": "About $1.85/hr at full time hours (NGN 470,000/month), below the $5 floor; hours flexible and own pace. Published 23 Nov 2026; needs 4 years annotation or evaluation experience.",
-   "logo": "assets/logos/sabirecruit.svg"
-  },
-  {
-   "title": "AI Trainer, LLM and Generative AI Specialist",
-   "platform": "Odixcity Consulting",
-   "pay": "NGN 400,000/month",
-   "pay_type": "salary",
-   "category": "AI training",
-   "apply_url": "https://www.jobberman.com/listings/ai-trainer-x8qmz0",
-   "description": "Architect and manage end to end training workflows including supervised fine tuning, RLHF and red teaming.",
-   "closing_date": "2026-12-31",
-   "eligibility": "Nigeria eligible",
-   "eligibility_group": "nigeria",
-   "pay_band": "under_10",
-   "note": "About $1.60/hr at full time hours (NGN 400,000/month), below the $5 floor. Published 5 Nov 2026; apply by email to cvs@odixcityconsulting.com.ng.",
-   "logo": "assets/logos/odixcity.svg"
   },
   {
    "title": "Lilt (platform to join)",
