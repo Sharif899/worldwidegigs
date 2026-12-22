@@ -19,8 +19,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Validate listings
-        run: python scripts/validate.py --as-of 2026-12-20
+      - name: Validate listings as of last_updated
+        run: |
+          AS_OF="$(python -c "import json; print(json.load(open('data/jobs.json'))['last_updated'])")"
+          echo "Validating listings as of $AS_OF (data/jobs.json last_updated)"
+          python scripts/validate.py --as-of "$AS_OF"
       - name: Run tests
         run: python -m unittest discover -s tests -v
       - name: Check JavaScript syntax
