@@ -62,7 +62,8 @@ class ValidateTests(unittest.TestCase):
     def test_duplicate_url_with_trailing_slash_rejected(self):
         data = fresh()
         url = data["listings"][0]["apply_url"]
-        data["listings"][1]["apply_url"] = url.rstrip("/") + "/"
+        base, separator, query = url.partition("?")
+        data["listings"][1]["apply_url"] = base.rstrip("/") + "/" + separator + query
         self.assertTrue(validate(data, TODAY))
 
     def test_stale_listing_rejected(self):
