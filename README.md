@@ -8,7 +8,7 @@ WorldwideGigs is a verified remote jobs board for AI and software work. It lists
 
 ## What it lists
 
-208 checked listings at the 23 December 2026 update: 85 Nigeria eligible, 42 worldwide and 81 where eligibility is not confirmed. Every card shows the title, platform, pay where stated, category, eligibility, checked date and whether the apply link is a referral link or a direct apply link. 19 cards carry the known WorldwideGigs micro1 referral link and may earn WorldwideGigs a reward at no extra cost to the applicant. 189 cards are direct apply links with no referral reward.
+250 checked listings at the 26 December 2026 update: 96 Nigeria eligible, 46 worldwide and 108 where eligibility is not confirmed. Every card shows the title, platform, pay where stated, category, eligibility, checked date and whether the apply link is a referral link or a direct apply link. 31 cards carry the known WorldwideGigs micro1 referral link and may earn WorldwideGigs a reward at no extra cost to the applicant. 219 cards are direct apply links with no referral reward.
 
 When a platform does not confirm Nigeria or worldwide eligibility, the card says eligibility is not confirmed instead of guessing. Roles can fill or close without notice, so confirm details on the hiring platform before applying.
 
@@ -38,7 +38,7 @@ Contributors can verify every claim on this page from the repository itself:
 2. The test suite holds 28 tests covering referral ownership, duplicate links, stale listings, closing dates, unsafe links, logo paths, page wiring, script escaping and contributor files.
 3. Continuous integration runs the validator, the full test suite and a syntax check on every push and pull request.
 4. A scheduled freshness workflow fails when listings go stale, so silence cannot hide an old board.
-5. Eligibility is shown as the hiring platform states it. The 81 listings marked not confirmed are an honest limit, not a guess dressed as a fact.
+5. Eligibility is shown as the hiring platform states it. The 108 listings marked not confirmed are an honest limit, not a guess dressed as a fact.
 6. Referral disclosure is enforced by code, not by trust. A pull request that adds any other referral link fails validation.
 
 Start with an issue labelled `good first issue` or `help wanted` at https://github.com/Sharif899/worldwidegigs/issues, then read [CONTRIBUTING.md](CONTRIBUTING.md) for listing quality, test and pull request standards. Please follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and report vulnerabilities privately under [SECURITY.md](SECURITY.md). Merged contributors are credited in release notes.
@@ -64,4 +64,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Star And Help Keep Listings Honest
 
-WorldwideGigs lists 208 live AI roles with Nigeria eligible, worldwide and eligibility not confirmed labels shown plainly. If it saved you time, star the repo. If you spot a wrong eligibility label, open an issue with the employer line that proves the correct label. Honest labels are the product.
+WorldwideGigs lists 250 live AI roles with Nigeria eligible, worldwide and eligibility not confirmed labels shown plainly. If it saved you time, star the repo. If you spot a wrong eligibility label, open an issue with the employer line that proves the correct label. Honest labels are the product.
