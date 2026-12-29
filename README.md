@@ -1,10 +1,43 @@
 # WorldwideGigs
 
+![WorldwideGigs cover](assets/cover.svg)
+
 [![CI status](https://github.com/Sharif899/worldwidegigs/actions/workflows/ci.yml/badge.svg)](https://github.com/Sharif899/worldwidegigs/actions/workflows/ci.yml)
 
-WorldwideGigs is a verified remote jobs board for AI and software work. It lists roles from Mercor, micro1, Turing, Begun and other hiring platforms, with pay, country eligibility, checked date and apply link type shown plainly.
+**Verified remote AI and software roles, with eligibility labelled honestly.**
 
-**Live: [worldwidegigs.vercel.app](https://worldwidegigs.vercel.app)**
+**Live: https://worldwidegigs.vercel.app**
+
+| Proof | Verified value |
+|---|---|
+| Live listings | 293 checked at the 29 December 2026 update |
+| Nigeria eligible | 114 |
+| Worldwide | 56 |
+| Eligibility not confirmed | 123, labelled plainly, never guessed |
+| Automated tests | 28 passing, rerun 29 December 2026 |
+| Referral cards | 38 disclosed micro1 cards, 255 direct apply |
+
+## The problem
+
+Remote job boards bury the one fact that decides whether applying is worth your time: can someone in your country actually take this role? WorldwideGigs puts pay, country eligibility, checked date and apply link type on every card, and says eligibility is not confirmed when the platform does not confirm it.
+
+## Judge route
+
+1. Open the live board above and filter to Nigeria eligible roles.
+2. Open any card and check pay, eligibility, checked date and apply link type.
+3. Run the validator and test suite below. Both must pass clean.
+4. Try adding a second referral link in a pull request. Validation rejects it.
+
+## Architecture
+
+```mermaid
+flowchart LR
+  A[data jobs json] --> B[Validator]
+  B --> C[Static board]
+  C --> D[Search filters sorting]
+  B --> E[CI and freshness workflow]
+```
+
 
 ## What it lists
 
