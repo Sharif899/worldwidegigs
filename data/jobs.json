@@ -3357,7 +3357,7 @@
       "eligibility_group": "nigeria",
       "hours": "Part time, flexible",
       "link_type": "direct",
-      "logo": null,
+      "logo": "assets/logos/opentrain-ai.svg",
       "note": "Posted 17 Dec 2026 on the official OpenTrain Nigeria page.",
       "pay": "$50 to $123 per hour",
       "pay_band": "band_50_plus",
@@ -3493,7 +3493,7 @@
       "link_type": "direct",
       "hours": "Flexible, on your own schedule",
       "contract_type": "Hourly contract",
-      "logo": "assets/logos/opentrain-ai.svg",
+      "logo": null,
       "checked_date": "2026-12-16",
       "closing_date": null,
       "note": null
