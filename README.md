@@ -10,12 +10,12 @@
 
 | Proof | Verified value |
 |---|---|
-| Live listings | 293 checked at the 29 December 2026 update |
-| Nigeria eligible | 114 |
-| Worldwide | 56 |
-| Eligibility not confirmed | 123, labelled plainly, never guessed |
-| Automated tests | 28 passing, rerun 29 December 2026 |
-| Referral cards | 38 disclosed micro1 cards, 255 direct apply |
+| Live listings | 315 checked at the 30 December 2026 update |
+| Nigeria eligible | 121 |
+| Worldwide | 60 |
+| Eligibility not confirmed | 134, labelled plainly, never guessed |
+| Automated tests | 28 passing, rerun 30 December 2026 |
+| Referral cards | 39 disclosed micro1 cards, 276 direct apply |
 
 ## The problem
 
@@ -41,7 +41,7 @@ flowchart LR
 
 ## What it lists
 
-293 checked listings at the 29 December 2026 update: 114 Nigeria eligible, 56 worldwide and 123 where eligibility is not confirmed. Every card shows the title, platform, pay where stated, category, eligibility, checked date and whether the apply link is a referral link or a direct apply link. 38 cards carry the known WorldwideGigs micro1 referral link and may earn WorldwideGigs a reward at no extra cost to the applicant. 255 cards are direct apply links with no referral reward.
+315 checked listings at the 30 December 2026 update: 121 Nigeria eligible, 60 worldwide and 134 where eligibility is not confirmed. Every card shows the title, platform, pay where stated, category, eligibility, checked date and whether the apply link is a referral link or a direct apply link. 39 cards carry the known WorldwideGigs micro1 referral link and may earn WorldwideGigs a reward at no extra cost to the applicant. 276 cards are direct apply links with no referral reward.
 
 When a platform does not confirm Nigeria or worldwide eligibility, the card says eligibility is not confirmed instead of guessing. Roles can fill or close without notice, so confirm details on the hiring platform before applying.
 
@@ -71,7 +71,7 @@ Contributors can verify every claim on this page from the repository itself:
 2. The test suite holds 28 tests covering referral ownership, duplicate links, stale listings, closing dates, unsafe links, logo paths, page wiring, script escaping and contributor files.
 3. Continuous integration runs the validator, the full test suite and a syntax check on every push and pull request.
 4. A scheduled freshness workflow fails when listings go stale, so silence cannot hide an old board.
-5. Eligibility is shown as the hiring platform states it. The 123 listings marked not confirmed are an honest limit, not a guess dressed as a fact.
+5. Eligibility is shown as the hiring platform states it. The 134 listings marked not confirmed are an honest limit, not a guess dressed as a fact.
 6. Referral disclosure is enforced by code, not by trust. A pull request that adds any other referral link fails validation.
 
 Start with an issue labelled `good first issue` or `help wanted` at https://github.com/Sharif899/worldwidegigs/issues, then read [CONTRIBUTING.md](CONTRIBUTING.md) for listing quality, test and pull request standards. Please follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and report vulnerabilities privately under [SECURITY.md](SECURITY.md). Merged contributors are credited in release notes.
@@ -97,4 +97,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Star And Help Keep Listings Honest
 
-WorldwideGigs lists 293 live AI roles with Nigeria eligible, worldwide and eligibility not confirmed labels shown plainly. If it saved you time, star the repo. If you spot a wrong eligibility label, open an issue with the employer line that proves the correct label. Honest labels are the product.
+WorldwideGigs lists 315 live AI roles with Nigeria eligible, worldwide and eligibility not confirmed labels shown plainly. If it saved you time, star the repo. If you spot a wrong eligibility label, open an issue with the employer line that proves the correct label. Honest labels are the product.
