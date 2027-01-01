@@ -24,16 +24,16 @@ No account, no sign up and no tracking wall. Applying always happens on the hiri
 
 | Proof | Verified value |
 |---|---|
-| Live listings | 321, checked at the 31 December 2026 update |
+| Live listings | 339, checked at the 1 January 2027 update |
 | Nigeria eligible | 121 |
 | Worldwide | 60 |
 | Eligibility not confirmed | 134, labelled plainly, never guessed |
 | Referral cards | 39 disclosed micro1 referral cards |
 | Direct apply cards | 276 with no referral reward |
-| Pay stated | 245 of 321 listings |
+| Pay stated | 263 of 339 listings |
 | Platforms covered | 26 |
-| Automated tests | 28 passing, rerun 31 December 2026 |
-| Listing validation | 321 listings validated clean on 31 December 2026 |
+| Automated tests | 28 passing, rerun 1 January 2027 |
+| Listing validation | 339 listings validated clean on 1 January 2027 |
 | Runtime dependencies | None, plain static site |
 | Build step | None |
 
@@ -47,7 +47,7 @@ Listing mix by category, counted from `data/jobs.json`:
 | Data | 18 |
 | Platform to join | 6 |
 
-Largest platforms on the board at the 31 December 2026 update: OpenTrain AI 80, Begun 47, Turing 45, micro1 39, Mercor 36 and YPAI 35.
+Largest platforms on the board at the 1 January 2027 update: OpenTrain AI 80, Turing 52, Begun 48, YPAI 42, micro1 40 and Mercor 36.
 
 ## Contents
 
@@ -169,7 +169,7 @@ sequenceDiagram
 |---|---|---|
 | Page | Plain HTML in `index.html` | The board must load fast and work anywhere static files are served |
 | Styling | Plain CSS in `styles.css` | Light theme, responsive cards, no framework weight |
-| Logic | Vanilla JavaScript in `app.js` | Search, filters and sorting over 321 listings need no framework |
+| Logic | Vanilla JavaScript in `app.js` | Search, filters and sorting over 339 listings need no framework |
 | Data | JSON in `data/jobs.json` | One reviewable file; every change is a visible diff |
 | Validation | Python 3 standard library in `scripts/validate.py` | Zero install checks that run the same locally and in CI |
 | Tests | Python unittest plus a Node search test | Data rules and page wiring covered without dependencies |
@@ -257,7 +257,7 @@ Add a listing by appending one object to the listings array in `data/jobs.json`.
 Then run the validator. It prints the listing count and date when the board is clean:
 
 ```text
-OK 321 listings validated as of 2026-12-31
+OK 339 listings validated as of 2027-01-01
 ```
 
 ## Security
@@ -283,7 +283,7 @@ python3 -m unittest discover -s tests -v
 node --check app.js
 ```
 
-Rerun on 31 December 2026: **28 tests passing**, the validator reported 321 listings validated clean, and the JavaScript syntax check passed.
+Rerun on 1 January 2027: **28 tests passing**, the validator reported 339 listings validated clean, and the JavaScript syntax check passed.
 
 The suite covers referral ownership, duplicate links, stale listings, future checked dates, closing dates, unsafe links, logo paths and unsafe SVG artwork, page wiring, script escaping and contributor files. The validator additionally checks required fields, HTTPS apply links, pay presence against pay band, eligibility groups, categories, pay types and link types on every run.
 
@@ -326,4 +326,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Star And Help Keep Listings Honest
 
-WorldwideGigs lists 321 live AI and software roles with Nigeria eligible, worldwide and eligibility not confirmed labels shown plainly. If it saved you time, star the repository. If you spot a wrong eligibility label, open an issue with the employer line that proves the correct label. Honest labels are the product.
+WorldwideGigs lists 339 live AI and software roles with Nigeria eligible, worldwide and eligibility not confirmed labels shown plainly. If it saved you time, star the repository. If you spot a wrong eligibility label, open an issue with the employer line that proves the correct label. Honest labels are the product.
